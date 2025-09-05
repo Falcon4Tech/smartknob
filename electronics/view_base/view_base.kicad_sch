@@ -5763,7 +5763,7 @@
 		)
 		(uuid "10d8ad0e-6a08-4053-92aa-23a15910fd21")
 	)
-	(text "MCU - ESP32 (T-MICRO32 PLUS)"
+	(text "MCU - ESP32-S2-WROOM-1U-N8R8"
 		(exclude_from_sim no)
 		(at 303.53 15.24 0)
 		(effects
@@ -7105,6 +7105,16 @@
 			(type default)
 		)
 		(uuid "1d9dc91c-3457-4ca5-8e42-43be60ae0831")
+	)
+	(wire
+		(pts
+			(xy 152.4 91.44) (xy 165.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e2e6c51-89a8-4340-bf28-0daeaa58dcaa")
 	)
 	(wire
 		(pts
@@ -8598,6 +8608,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 76.2) (xy 165.1 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c4e4f2-6723-4dea-b4fc-f44990b34d2e")
+	)
+	(wire
+		(pts
 			(xy 30.48 99.06) (xy 30.48 104.14)
 		)
 		(stroke
@@ -9738,6 +9758,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 83.82) (xy 165.1 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d44c19e8-113b-4e04-8883-4b26a1e6ee34")
+	)
+	(wire
+		(pts
 			(xy 201.93 132.08) (xy 207.01 132.08)
 		)
 		(stroke
@@ -10617,6 +10647,16 @@
 		)
 		(uuid "3ed96981-976a-416a-b05f-5684115985e9")
 	)
+	(label "TX"
+		(at 152.4 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fb5b4a6-99fd-4a5b-90d9-df69f20e18e4")
+	)
 	(label "STRAIN_E-"
 		(at 147.32 191.77 0)
 		(effects
@@ -10646,6 +10686,16 @@
 			(justify left bottom)
 		)
 		(uuid "45836d49-cd5f-417d-b0f6-c8b43d196a36")
+	)
+	(label "RX"
+		(at 152.4 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48f22ad2-ec14-4a09-a1da-fb58f00b9c91")
 	)
 	(label "USB_CC2"
 		(at 67.31 68.58 180)
@@ -10958,6 +11008,16 @@
 		)
 		(uuid "9f969b13-1795-4747-8326-93bdc304ed56")
 	)
+	(label "ESP32_BOOT"
+		(at 152.4 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1292633-c839-4c7d-9fea-e8cbbfe2108c")
+	)
 	(label "MAG_DO"
 		(at 403.86 97.79 0)
 		(effects
@@ -11139,7 +11199,7 @@
 		(uuid "d8eb202a-33b8-4543-9169-7b8a4ce87c93")
 	)
 	(label "ESP32_BOOT"
-		(at 403.86 64.77 0)
+		(at 398.78 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22540,6 +22600,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 165.1 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "532f32a0-125e-447b-a192-5925dfda36d6")
+		(property "Reference" "TP14"
+			(at 166.37 82.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX"
+			(at 166.37 85.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Modified:TestPoint_Pad_D2.0mm_ValueSilk"
+			(at 170.18 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 170.18 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 165.1 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1bd45a95-208b-45aa-8a32-e30869349296")
+		)
+		(instances
+			(project "view_base"
+				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 214.63 207.01 0)
 		(unit 1)
@@ -22666,6 +22793,140 @@
 			(project "view_base"
 				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
 					(reference "NT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 165.1 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c2cbdb5-0a45-49c0-a6c5-0e6745546ad7")
+		(property "Reference" "TP13"
+			(at 166.37 74.9299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BOOT"
+			(at 166.37 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Modified:TestPoint_Pad_D2.0mm_ValueSilk"
+			(at 170.18 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 170.18 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 165.1 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3e79cb0c-0bef-4e05-99bc-9bdea7b206fa")
+		)
+		(instances
+			(project ""
+				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 165.1 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d46bc97-dd14-410d-981d-8a0dd771f6ac")
+		(property "Reference" "TP15"
+			(at 166.37 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TX"
+			(at 166.37 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Modified:TestPoint_Pad_D2.0mm_ValueSilk"
+			(at 170.18 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 170.18 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 165.1 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "99f7ae15-279f-40f5-af45-d723ca0dd566")
+		)
+		(instances
+			(project "view_base"
+				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
+					(reference "TP15")
 					(unit 1)
 				)
 			)
