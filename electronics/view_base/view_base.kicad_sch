@@ -3686,6 +3686,113 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MountingHole_Pad_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_Pad_1_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:AP7361C-33E"
 			(pin_names
 				(offset 0.254)
@@ -5738,6 +5845,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 148.59 69.85)
+		(end 173.99 96.52)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f8986fb2-1b78-43b8-b5ce-de9cee95558f)
+	)
 	(text "POWER"
 		(exclude_from_sim no)
 		(at 12.7 15.24 0)
@@ -6123,12 +6242,6 @@
 		(uuid "37728c8e-efcc-462c-a749-47b6bfcbaf37")
 	)
 	(junction
-		(at 317.5 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "386faf3f-2adf-472a-84bf-bd511edf2429")
-	)
-	(junction
 		(at 200.66 234.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6139,12 +6252,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d70e675-48ae-4edd-b95d-3ca51e634018")
-	)
-	(junction
-		(at 317.5 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e87b259-dfc1-4885-8dcf-7e7ae39674ed")
 	)
 	(junction
 		(at 144.78 234.95)
@@ -6357,6 +6464,12 @@
 		(uuid "9a595c4c-9ac1-4ae3-8ff3-1b7f2281a894")
 	)
 	(junction
+		(at 316.23 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9af82ac1-0311-476b-8dbf-247ea4df17cf")
+	)
+	(junction
 		(at 45.72 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6559,6 +6672,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa918b6d-f6cf-4471-be3b-4ff713f55a2e")
+	)
+	(junction
+		(at 316.23 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc2443b6-0a7b-443e-af35-8f8b5881cec3")
 	)
 	(junction
 		(at 207.01 134.62)
@@ -7378,7 +7497,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 35.56) (xy 317.5 35.56)
+			(xy 312.42 35.56) (xy 316.23 35.56)
 		)
 		(stroke
 			(width 0)
@@ -8358,7 +8477,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 30.48) (xy 317.5 30.48)
+			(xy 312.42 30.48) (xy 316.23 30.48)
 		)
 		(stroke
 			(width 0)
@@ -8965,16 +9084,6 @@
 			(type default)
 		)
 		(uuid "9e0e6fc0-a269-4822-b93d-4c5e6689ff11")
-	)
-	(wire
-		(pts
-			(xy 312.42 35.56) (xy 317.5 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e136ac4-5d28-4814-9ebf-c30c372bc2ec")
 	)
 	(wire
 		(pts
@@ -9908,6 +10017,16 @@
 	)
 	(wire
 		(pts
+			(xy 316.23 30.48) (xy 326.39 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9ecfae-06db-438c-bf06-4e95fe3c3de9")
+	)
+	(wire
+		(pts
 			(xy 201.93 137.16) (xy 207.01 137.16)
 		)
 		(stroke
@@ -9935,16 +10054,6 @@
 			(type default)
 		)
 		(uuid "de438bc3-2eba-4b9f-95e9-35ce5db157f6")
-	)
-	(wire
-		(pts
-			(xy 317.5 30.48) (xy 312.42 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de552ae9-cde6-4643-8cc7-9de2579dadae")
 	)
 	(wire
 		(pts
@@ -10105,6 +10214,16 @@
 			(type default)
 		)
 		(uuid "e7893166-2c2c-41b4-bd84-76ebc2e06551")
+	)
+	(wire
+		(pts
+			(xy 316.23 35.56) (xy 326.39 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9547cba-0c53-40f5-b20a-0421e4830746")
 	)
 	(wire
 		(pts
@@ -13800,6 +13919,7 @@
 		)
 	)
 	(symbol
+		(lib_name "MountingHole_Pad_1")
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 154.94 40.64 0)
 		(unit 1)
@@ -13844,12 +13964,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole with connection"
 			(at 154.94 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Note" "Screw: M2x5 (pan/round); Nut: M2 hex. LCSC min qty 50 (but still very cheap)"
@@ -20675,101 +20796,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 317.5 33.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000623909d3")
-		(property "Reference" "C24"
-			(at 319.8368 31.8516 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 319.8368 34.163 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Digikey" "1276-2891-1-ND"
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mouser" "187-CL21A106KAYNNNE"
-			(at 317.5 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c5724830-876f-4e9b-86e3-7901f03e1dee")
-		)
-		(pin "2"
-			(uuid "6c75a365-5449-42d6-b855-2a8b759a7a56")
-		)
-		(instances
-			(project "view_base"
-				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 312.42 27.94 0)
 		(unit 1)
@@ -22499,6 +22525,101 @@
 			(project "view_base"
 				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
 					(reference "#PWR0147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 316.23 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "31fb83b0-6bbd-4d5b-9d2e-b0098bdb5a30")
+		(property "Reference" "C24"
+			(at 318.5668 31.8516 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 318.5668 34.163 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98190"
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey" "1276-CL21A226MAYNNNECT-ND"
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mouser" "187-CL21A226MAYNNNE"
+			(at 316.23 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "76334fba-78e7-48ed-b9d4-d29cd47ad551")
+		)
+		(pin "2"
+			(uuid "f6b8c5da-a431-4f3c-a2c6-ddd72352262a")
+		)
+		(instances
+			(project "view_base"
+				(path "/5edcefbe-9766-42c8-9529-28d0ec865573"
+					(reference "C24")
 					(unit 1)
 				)
 			)
