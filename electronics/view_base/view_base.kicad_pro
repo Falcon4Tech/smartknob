@@ -37,7 +37,7 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
+          "drill": 1.7,
           "height": 1.45,
           "width": 1.0
         },
@@ -528,7 +528,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../FreeCad/SmartKnob/view_base.step",
       "svg": "",
       "vrml": ""
     },
